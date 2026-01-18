@@ -1,0 +1,14 @@
+[
+  {
+    "hostname": "server-A",
+    "ip": "192.168.1.10",
+    "software": "Apache 2.4.49",
+    "status": "Public"
+  },
+  {
+    "hostname": "server-B",
+    "ip": "10.0.0.5",
+    "software": "MySQL 8.0",
+    "status": "Private"
+  }
+]
